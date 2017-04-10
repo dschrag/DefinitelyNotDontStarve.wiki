@@ -2,6 +2,5 @@ Welcome to the DefinitelyNotDontStarve wiki!
 
 1. Systems
     1. [Inventory](/dschrag/DefinitelyNotDontStarve/wiki/Inventory)
-[[/inventory]]
     2. Movement
 2. Mechanics
