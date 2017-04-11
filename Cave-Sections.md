@@ -21,3 +21,7 @@ All cave sections need to be able to rotate THEMSELVES into place. There is a he
 The first randomization happens with the selection of doors. This is handled in the Level Blueprint. 
 
 The second round is the selection of a random cave of the given segment. (ie. which of the many X sections to create). Then the cave itself may choose to randomize itself. 
+
+## Designing Caves
+
+All of the caves (with limited exception) fit within a cubic space and have all exits in the same location. When adding features to the cave, this must remain consistent so that caves do not conflict with each other. 
