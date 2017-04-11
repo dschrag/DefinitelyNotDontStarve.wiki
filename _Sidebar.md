@@ -1,4 +1,7 @@
-- Game Mechanics
+**Game Mechanics**
+
   - [[Inventory]]
-- World Generation
+
+**World Generation**
+
   - [[Cave Sections]]
