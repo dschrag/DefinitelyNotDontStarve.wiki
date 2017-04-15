@@ -25,3 +25,7 @@ The second round is the selection of a random cave of the given segment. (ie. wh
 ## Designing Caves
 
 All of the caves (with limited exception) fit within a cubic space and have all exits in the same location. When adding features to the cave, this must remain consistent so that caves do not conflict with each other. 
+
+### Item spawns
+
+A cave section can allow spawning of items within it using spawn arrows. Create an arrow component with a tag of "item" and then call "Grab Item Arrows" in OnBeginPlay. This will populate the appropriate arrays that will be used by the item placer to populate the map with items. 
